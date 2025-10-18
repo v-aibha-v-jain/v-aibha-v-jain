@@ -49,7 +49,7 @@
       </td>
       <td>
         <a href="https://www.credly.com/badges/126a8bfe-0f3e-4803-9e0e-6890f1f34d5b/public_url">
-        <img src="https://images.credly.com/size/150x150/images/73e4a58b-a8ef-41a3-a7db-9183dd269882/image.png">
+        <img src="https://images.credly.com/size/150x150/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob">
         </a>
       </td>
       <td>
