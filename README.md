@@ -175,9 +175,18 @@ const Tech_Stack = {
 ###
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=v-aibha-v-jain&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  /><br>
+  
+  <img src="https://github-stats-alpha.vercel.app/api?username=v-aibha-v-jain&cc=000&tc=fff&ic=fff&bc=000"><br>
+  <img src="https://streak-stats.demolab.com?user=v-aibha-v-jain&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+</div>
+
+<!--
+<h3 align="center">🔝 Top Contributed Repo </h3>
+<p align="center"><img src="https://github-contributor-stats.vercel.app/api?username=v-aibha-v-jain&limit=5&theme=discord_old_blurple&combine_all_yearly_contributions=true" /></p>
+-->
+
+<div align="center">
+<p><a href="https://www.buymeacoffee.com/why_bhav"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="why_bhav" /></a></p>
 </div>
 
 
-<h3 align="center">🔝 Top Contributed Repo </h3>
-<p align="center"><img src="https://github-contributor-stats.vercel.app/api?username=v-aibha-v-jain&limit=5&theme=discord_old_blurple&combine_all_yearly_contributions=true" /></p>
