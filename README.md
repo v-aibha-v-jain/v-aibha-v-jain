@@ -83,7 +83,7 @@ const Tech_Stack = {
     [ Node, TypeScript, Angular, ModularJS, React, Express ]
   },
   App_Dev: {
-    [ Java, Kotlin, Dart, Flutter, GoLang ]
+    [ Java, GoLang ]
   },
   Back_end: {
     [ Flask, PHP, Express ]
@@ -97,7 +97,7 @@ const Tech_Stack = {
   Tools: {
     [
       VScode, Eclipse, AndroidStudio, MySql, MongoDB, FireBase,
-      Render, SupaBase, Vercel, Hostinger, Figma,
+      Render, SupaBase, Vercel, Hostinger, AWS, Figma,
       UiPathStudio, BluePrism
     ] // and ofc github
   }
