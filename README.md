@@ -37,29 +37,27 @@
 
 
 <div align="center">
+  <h3>Credly Badges</h3>
   <table>
     <tr>
-      <h3 align = "center">Credly Badges</h3>
-    </tr>
-    <tr>
-      <td>
-         <a href="https://www.credly.com/badges/edc07055-e7dc-4345-81ab-2206c836c6a8/public_url">
-        <img src="https://images.credly.com/size/150x150/images/0bf0f2da-a699-4c82-82e2-56dcf1f2e1c7/image.png">
+      <td align="center" width="150">
+        <a href="https://www.credly.com/badges/edc07055-e7dc-4345-81ab-2206c836c6a8/public_url">
+          <img src="https://images.credly.com/size/150x150/images/0bf0f2da-a699-4c82-82e2-56dcf1f2e1c7/image.png" width="110" alt="Google Cybersecurity Certificate">
         </a>
       </td>
-      <td>
+      <td align="center" width="150">
         <a href="https://www.credly.com/badges/126a8bfe-0f3e-4803-9e0e-6890f1f34d5b/public_url">
-        <img src="https://images.credly.com/size/150x150/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob">
+          <img src="https://images.credly.com/size/150x150/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="110" alt="AWS Academy Cloud Foundations">
         </a>
       </td>
-      <td>
+      <td align="center" width="150">
         <a href="https://www.credly.com/badges/dc5ce116-e946-407a-9e48-3dfe9a32518a/public_url">
-        <img src="https://images.credly.com/size/127x127/images/59248cc0-2be2-432c-8268-8cded324ec33/image.png">
+          <img src="https://images.credly.com/size/150x150/images/59248cc0-2be2-432c-8268-8cded324ec33/image.png" width="110" alt="Red Hat Academy">
         </a>
       </td>
-      <td>
+      <td align="center" width="150">
         <a href="https://www.credly.com/badges/78121bcd-c177-4709-b372-53ce0372fe0f/public_url">
-        <img src="https://images.credly.com/size/127x127/images/b38a42e0-dc58-4ce2-b6c0-28d978e8aaad/image.png">
+          <img src="https://images.credly.com/size/150x150/images/b38a42e0-dc58-4ce2-b6c0-28d978e8aaad/image.png" width="110" alt="Cisco Networking Academy">
         </a>
       </td>
     </tr>
